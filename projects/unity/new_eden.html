@@ -2,192 +2,46 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eduard Ciofu - Personal Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>New Eden, Eduard Ciofu</title>
+    <meta name="description" content="Learn an alien language to move forward, drawing its signs by hand and switching between AR and VR as you play.">
+    <meta name="theme-color" content="#0A0819">
     <link rel="icon" type="image/png" href="../../Content/icons/ue_favicon.png">
-    <link rel="stylesheet" type="text/css" href="../../style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preload" href="../../Content/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../style.css">
 </head>
 <body>
-    <!-- Navigation (same as homepage) -->
-    <nav class="nav-header">
-        <div class="header-titles">
-            <a href="../../index.html" class="home-link">
-                <h1>EDUARD CIOFU</h1>
-            </a>
-            <div class="subtitle">Gameplay Programmer with experience in Unreal Engine C++ and Unity</div>
-        </div>
-
-        <button class="menu-toggle" aria-label="Toggle navigation">
-            <i class="fas fa-bars"></i>
-        </button>
-
-        <div class="nav-links">
-            <a href="../../index.html">Projects</a>
-            <a href="../../resume.html">Resume</a>
-            <a href="mailto:cfedward@proton.me" class="email-link">cfedward@proton.me</a>
-            <div class="social-icons desktop-socials">
-                <a href="https://www.linkedin.com/in/eduard-ciofu-952306227/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/CFEdward" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.youtube.com/@KinglessKing7" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-            </div>
-            <div class="social-icons mobile-socials-dropdown">
-                <a href="https://www.linkedin.com/in/eduard-ciofu-952306227/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/CFEdward" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.youtube.com/@KinglessKing7" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-            </div>
-        </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="w">
+    <a class="id" href="../../index.html">Eduard Ciofu</a>
+    <nav aria-label="Main">
+        <a href="../../index.html#projects">Projects</a>
+        <a href="../../resume.html">Resume</a>
+        <a href="#contact">Contact</a>
     </nav>
+</div></header>
 
-    <main class="project-main">
-        <div class="project-header">
-            <!-- Desktop back button -->
-            <a href="../../index.html" class="back-button desktop-only">
-                <i class="fas fa-arrow-left"></i>
-                Back to Projects
-            </a>
-
-            <h1 class="project-title">New Eden</h1>
-
-            <!-- Mobile buttons container -->
-            <div class="project-buttons-container">
-                <!-- Mobile back button -->
-                <a href="../../index.html" class="back-button mobile-only">
-                    <i class="fas fa-arrow-left"></i>
-                    Back to Projects
-                </a>
-
-                <!-- GitHub button -->
-                <a href="https://github.com/CFEdward/y2-block1" class="github-button" target="_blank" rel="noopener noreferrer">
-                    <i class="fab fa-github"></i>
-                    GitHub Repo
-                </a>
-            </div>
-        </div>
-
-        <div class="project-columns">
-            <!-- Left Column - Project Details -->
-            <div class="project-details">
-                <section class="project-section">
-                    <h3>Overview</h3>
-                    <ul>
-                        <li><strong>VR and AR</strong></li>
-                        <li><strong>Hand Tracking</strong></li>
-                        <li><strong>Drawing mechanic</strong></li>
-                        <li><strong>Object placing in AR</strong></li>
-                        <li><strong>Smoothly swap between VR and AR</strong></li>
-                    </ul>
-                </section>
-
-                <section class="project-section">
-                    <h3>Technical Details</h3>
-                    <ul>
-                        <li><strong>Engine:</strong> Unity</li>
-                        <li><strong>Team:</strong> Restless Nights Games (Size: 5)</li>
-                        <li><strong>Role:</strong> Lead Programmer</li>
-                        <li><strong>Genre:</strong> VR/AR Adventure</li>
-                        <li><strong>Platform:</strong> Meta Quest</li>
-                    </ul>
-                </section>
-
-                <section class="project-section">
-                    <h3>Features</h3>
-                    <p>
-                        An adventure to an alien planet where the player needs to learn the local language in order to progress.
-                    </p><br />
-                    <p>
-                        You can switch between AR and VR when you pick up the controllers.
-                    </p><br />
-                    <p>
-                        Use hand tracking to draw shapes in order to learn the signs.
-                    </p><br />
-                    <p>
-                        Use your newly gained knowledge to communicate with the aliens.
-                    </p>
-                </section>
-            </div>
-
-            <!-- Right Column - Media -->
-            <div class="project-media">
-                <div class="video-container">
-                    <iframe src="https://www.youtube.com/embed/HkEvtz3fpsQ?autoplay=1&mute=1&rel=0&loop=1&playlist=HkEvtz3fpsQ"
-                            frameborder="0"
-                            allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen>
-                    </iframe>
-                </div>
-
-                <section class="gallery-section">
-                    <h3 class="gallery-title">Gallery</h3>
-                    <div class="gallery-container">
-                        <button class="scroll-arrow gallery-scroll-left" aria-label="Scroll gallery left">
-                            <i class="fas fa-chevron-left"></i>
-                        </button>
-                        <div class="gallery-grid">
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/new_eden/new_eden_signs_1.png">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/new_eden/new_eden_map_1.png">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/new_eden/new_eden_signs_2.png">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/new_eden/new_eden_map_2.png">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/new_eden/new_eden_map_3.png">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/new_eden/new_eden_map_4.png">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/new_eden/new_eden_map_5.png">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/new_eden/new_eden_map_6.png">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/new_eden/new_eden_map_7.png">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/new_eden/new_eden_map_8.png">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/new_eden/new_eden_map_9.png">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/new_eden/new_eden_map_10.png">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/new_eden/new_eden_map_11.png">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/new_eden/new_eden_map_12.png">
-                            </div>
-                        </div>
-                        <button class="scroll-arrow gallery-scroll-right" aria-label="Scroll gallery right">
-                            <i class="fas fa-chevron-right"></i>
-                        </button>
-                    </div>
-                </section>
-            </div>
-        </div>
-    </main>
-
-    <footer>
-        <div class="footer-content">
-            <a href="mailto:cfedward@proton.me" class="email-link footer-email">cfedward@proton.me</a>
-            <div class="copyright">
-                <a target="_blank" href="https://icons8.com/icon/69503/unreal-engine">Unreal Engine</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
-            </div>
-            <div class="copyright">
-                Copyright © 2025 Eduard Ciofu. All rights reserved.
-            </div>
-        </div>
-    </footer>
-
-    <script src="../../scripts.js"></script>
+<main id="main">
+<section class="band top"><div class="w">
+    <a class="back" href="../../index.html#projects">Back to projects</a>
+    <div class="title"><h1>New Eden</h1><a class="btn" href="https://github.com/CFEdward/y2-block1" target="_blank" rel="noopener noreferrer">View code on GitHub</a></div>
+</div></section>
+<div class="w media">
+    <div class="video"><iframe src="https://www.youtube.com/embed/HkEvtz3fpsQ?autoplay=1&amp;mute=1&amp;rel=0&amp;loop=1&amp;playlist=HkEvtz3fpsQ" title="New Eden gameplay video" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <section><h2>Technical details</h2><dl class="facts"><div><dt>Engine</dt><dd>Unity</dd></div><div><dt>Team</dt><dd>Restless Nights Games (Size: 5)</dd></div><div><dt>Role</dt><dd>Lead Programmer</dd></div><div><dt>Genre</dt><dd>VR/AR Adventure</dd></div><div><dt>Platform</dt><dd>Meta Quest</dd></div></dl></section>
+</div>
+<div class="w two sec">
+    <section class="prose"><h2>Features</h2><p>An adventure to an alien planet where the player needs to learn the local language in order to progress.</p><p>You can switch between AR and VR when you pick up the controllers.</p><p>Use hand tracking to draw shapes in order to learn the signs.</p><p>Use your newly gained knowledge to communicate with the aliens.</p></section>
+    <section><h2>Overview</h2><ul class="skills"><li>VR and AR</li><li>Hand Tracking</li><li>Drawing mechanic</li><li>Object placing in AR</li><li>Smoothly swap between VR and AR</li></ul></section>
+</div>
+<section class="w gal"><h2>Gallery</h2><div class="shots"><a href="../../Content/web/gallery/new_eden_signs_1.webp"><img src="../../Content/web/gallery/new_eden_signs_1_s.webp" width="452" height="640" alt="New Eden screenshot 1 of 14" loading="lazy"></a><a href="../../Content/web/gallery/new_eden_map_1.webp"><img src="../../Content/web/gallery/new_eden_map_1_s.webp" width="640" height="341" alt="New Eden screenshot 2 of 14" loading="lazy"></a><a href="../../Content/web/gallery/new_eden_signs_2.webp"><img src="../../Content/web/gallery/new_eden_signs_2_s.webp" width="452" height="640" alt="New Eden screenshot 3 of 14" loading="lazy"></a><a href="../../Content/web/gallery/new_eden_map_2.webp"><img src="../../Content/web/gallery/new_eden_map_2_s.webp" width="640" height="395" alt="New Eden screenshot 4 of 14" loading="lazy"></a><a href="../../Content/web/gallery/new_eden_map_3.webp"><img src="../../Content/web/gallery/new_eden_map_3_s.webp" width="640" height="335" alt="New Eden screenshot 5 of 14" loading="lazy"></a><a href="../../Content/web/gallery/new_eden_map_4.webp"><img src="../../Content/web/gallery/new_eden_map_4_s.webp" width="640" height="420" alt="New Eden screenshot 6 of 14" loading="lazy"></a><a href="../../Content/web/gallery/new_eden_map_5.webp"><img src="../../Content/web/gallery/new_eden_map_5_s.webp" width="640" height="351" alt="New Eden screenshot 7 of 14" loading="lazy"></a><a href="../../Content/web/gallery/new_eden_map_6.webp"><img src="../../Content/web/gallery/new_eden_map_6_s.webp" width="640" height="299" alt="New Eden screenshot 8 of 14" loading="lazy"></a><a href="../../Content/web/gallery/new_eden_map_7.webp"><img src="../../Content/web/gallery/new_eden_map_7_s.webp" width="640" height="347" alt="New Eden screenshot 9 of 14" loading="lazy"></a><a href="../../Content/web/gallery/new_eden_map_8.webp"><img src="../../Content/web/gallery/new_eden_map_8_s.webp" width="640" height="406" alt="New Eden screenshot 10 of 14" loading="lazy"></a><a href="../../Content/web/gallery/new_eden_map_9.webp"><img src="../../Content/web/gallery/new_eden_map_9_s.webp" width="640" height="461" alt="New Eden screenshot 11 of 14" loading="lazy"></a><a href="../../Content/web/gallery/new_eden_map_10.webp"><img src="../../Content/web/gallery/new_eden_map_10_s.webp" width="640" height="399" alt="New Eden screenshot 12 of 14" loading="lazy"></a><a href="../../Content/web/gallery/new_eden_map_11.webp"><img src="../../Content/web/gallery/new_eden_map_11_s.webp" width="640" height="357" alt="New Eden screenshot 13 of 14" loading="lazy"></a><a href="../../Content/web/gallery/new_eden_map_12.webp"><img src="../../Content/web/gallery/new_eden_map_12_s.webp" width="640" height="380" alt="New Eden screenshot 14 of 14" loading="lazy"></a></div></section>
+<a class="next" href="../unity/scoop.html"><div class="w"><span>Next project</span><strong>Scoop</strong></div></a>
+</main>
+<footer id="contact"><div class="w">
+    <h2><a href="mailto:cfedward@proton.me">cfedward@proton.me</a></h2>
+    <div class="links"><a href="https://www.linkedin.com/in/eduard-ciofu-952306227/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/CFEdward" target="_blank" rel="noopener">GitHub</a><a href="https://www.youtube.com/@KinglessKing7" target="_blank" rel="noopener">YouTube</a><a href="../../resume.html">Resume</a></div>
+    <p class="credit"><span>Copyright © 2025 Eduard Ciofu. All rights reserved.</span><span><a href="https://icons8.com/icon/69503/unreal-engine" target="_blank" rel="noopener">Unreal Engine</a> icon by <a href="https://icons8.com" target="_blank" rel="noopener">Icons8</a></span></p>
+</div></footer>
+<script src="../../scripts.js"></script>
 </body>
 </html>

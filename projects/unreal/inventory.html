@@ -2,169 +2,46 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eduard Ciofu - Personal Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inventory Plugin, Eduard Ciofu</title>
+    <meta name="description" content="A spatial grid inventory packaged as a plugin. Items are assembled from modular fragments, so new behaviour drops in.">
+    <meta name="theme-color" content="#0A0819">
     <link rel="icon" type="image/png" href="../../Content/icons/ue_favicon.png">
-    <link rel="stylesheet" type="text/css" href="../../style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preload" href="../../Content/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../style.css">
 </head>
 <body>
-    <nav class="nav-header">
-        <div class="header-titles">
-            <a href="../../index.html" class="home-link">
-                <h1>EDUARD CIOFU</h1>
-            </a>
-            <div class="subtitle">Gameplay Programmer with experience in Unreal Engine C++ and Unity</div>
-        </div>
-
-        <button class="menu-toggle" aria-label="Toggle navigation">
-            <i class="fas fa-bars"></i>
-        </button>
-
-        <div class="nav-links">
-            <a href="../../index.html">Projects</a>
-            <a href="../../resume.html">Resume</a>
-            <a href="mailto:cfedward@proton.me" class="email-link">cfedward@proton.me</a>
-            <div class="social-icons desktop-socials">
-                <a href="https://www.linkedin.com/in/eduard-ciofu-952306227/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/CFEdward" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.youtube.com/@KinglessKing7" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-            </div>
-            <div class="social-icons mobile-socials-dropdown">
-                <a href="https://www.linkedin.com/in/eduard-ciofu-952306227/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/CFEdward" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.youtube.com/@KinglessKing7" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-            </div>
-        </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="w">
+    <a class="id" href="../../index.html">Eduard Ciofu</a>
+    <nav aria-label="Main">
+        <a href="../../index.html#projects">Projects</a>
+        <a href="../../resume.html">Resume</a>
+        <a href="#contact">Contact</a>
     </nav>
+</div></header>
 
-    <main class="project-main">
-        <div class="project-header">
-            <a href="../../index.html" class="back-button desktop-only">
-                <i class="fas fa-arrow-left"></i>
-                Back to Projects
-            </a>
-
-            <h1 class="project-title">Inventory Plugin</h1>
-
-            <div class="project-buttons-container">
-                <a href="../../index.html" class="back-button mobile-only">
-                    <i class="fas fa-arrow-left"></i>
-                    Back to Projects
-                </a>
-
-                <a href="https://github.com/CFEdward/inventory-plugin/tree/reskin-1" class="github-button" target="_blank" rel="noopener noreferrer">
-                    <i class="fab fa-github"></i>
-                    GitHub Repo
-                </a>
-            </div>
-        </div>
-
-        <div class="project-columns">
-            <!-- Left Column - Project Details -->
-            <div class="project-details">
-                <section class="project-section">
-                    <h3>Overview</h3>
-                    <ul>
-                        <li><strong>Spatial Inventory</strong></li>
-                        <li><strong>Functional Items</strong></li>
-                        <li><strong>Item Fragment System</strong></li>
-                        <li><strong>Tooltip popups</strong></li>
-                        <li><strong>Equipment</strong></li>
-                        <li><strong>Consumables</strong></li>
-                        <li><strong>Stackable Items</strong></li>
-                        <li><strong>Programmed for Multiplayer</strong></li>
-                    </ul>
-                </section>
-
-                <section class="project-section">
-                    <h3>Technical Details</h3>
-                    <ul>
-                        <li><strong>Engine:</strong> Unreal Engine 5</li>
-                        <li><strong>Role:</strong> Solo Developer</li>
-                        <li><strong>Genre:</strong> Plugin</li>
-                        <li><strong>Platform:</strong> PC</li>
-                    </ul>
-                </section>
-
-                <section class="project-section">
-                    <h3>Features</h3>
-                    <p>
-                        This is a spatial inventory with item grids for different categories (Equippable, Consumable, and Craftable)
-                        and the ability to switch between grids filled with items. Items can be different sizes, each taking up a different
-                        number of squares in the grid, and items can be stackable, allowing for splitting, combining, consuming, and dropping items.
-                    </p><br />
-                    <p>
-                        This is made possible by an <strong>Item Fragment</strong> system whereby items can be customized by adding modular
-                        "Fragments" to give them functionality. Add a Grid Fragment to make the item capable of taking up multiple squares on
-                        the grid, add an Equippable Fragment to make the item equippable, etc.
-                    </p><br />
-                    <p>
-                        The inventory is coded in its own separate plugin, which can be added to multiple game projects.
-                    </p>
-                </section>
-            </div>
-
-            <!-- Right Column - Media -->
-            <div class="project-media">
-                <div class="video-container">
-                    <iframe src="https://www.youtube.com/embed/UWAOS-_bZyc?autoplay=1&mute=1&rel=0&loop=1&playlist=UWAOS-_bZyc"
-                            frameborder="0"
-                            allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen>
-                    </iframe>
-                </div>
-
-                <section class="gallery-section">
-                    <h3 class="gallery-title">Gallery</h3>
-                    <div class="gallery-container">
-                        <button class="scroll-arrow gallery-scroll-left" aria-label="Scroll gallery left">
-                            <i class="fas fa-chevron-left"></i>
-                        </button>
-                        <div class="gallery-grid">
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/inventory/inventory_fragments.jpg">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/inventory/inventory_tooltip.jpg">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/inventory/inventory_character_1.jpg">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/inventory/inventory_character_2.jpg">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/inventory/inventory_items_1.jpg">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/inventory/inventory_items_2.jpg">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/inventory/inventory_options.jpg">
-                            </div>
-                        </div>
-                        <button class="scroll-arrow gallery-scroll-right" aria-label="Scroll gallery right">
-                            <i class="fas fa-chevron-right"></i>
-                        </button>
-                    </div>
-                </section>
-            </div>
-        </div>
-    </main>
-
-    <footer>
-        <div class="footer-content">
-            <a href="mailto:cfedward@proton.me" class="email-link footer-email">cfedward@proton.me</a>
-            <div class="copyright">
-                <a target="_blank" href="https://icons8.com/icon/69503/unreal-engine">Unreal Engine</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
-            </div>
-            <div class="copyright">
-                Copyright © 2025 Eduard Ciofu. All rights reserved.
-            </div>
-        </div>
-    </footer>
-
-    <script src="../../scripts.js"></script>
+<main id="main">
+<section class="band top"><div class="w">
+    <a class="back" href="../../index.html#projects">Back to projects</a>
+    <div class="title"><h1>Inventory Plugin</h1><a class="btn" href="https://github.com/CFEdward/inventory-plugin/tree/reskin-1" target="_blank" rel="noopener noreferrer">View code on GitHub</a></div>
+</div></section>
+<div class="w media">
+    <div class="video"><iframe src="https://www.youtube.com/embed/UWAOS-_bZyc?autoplay=1&amp;mute=1&amp;rel=0&amp;loop=1&amp;playlist=UWAOS-_bZyc" title="Inventory Plugin gameplay video" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <section><h2>Technical details</h2><dl class="facts"><div><dt>Engine</dt><dd>Unreal Engine 5</dd></div><div><dt>Role</dt><dd>Solo Developer</dd></div><div><dt>Genre</dt><dd>Plugin</dd></div><div><dt>Platform</dt><dd>PC</dd></div></dl></section>
+</div>
+<div class="w two sec">
+    <section class="prose"><h2>Features</h2><p>This is a spatial inventory with item grids for different categories (Equippable, Consumable, and Craftable) and the ability to switch between grids filled with items. Items can be different sizes, each taking up a different number of squares in the grid, and items can be stackable, allowing for splitting, combining, consuming, and dropping items.</p><p>This is made possible by an <strong>Item Fragment</strong> system whereby items can be customized by adding modular "Fragments" to give them functionality. Add a Grid Fragment to make the item capable of taking up multiple squares on the grid, add an Equippable Fragment to make the item equippable, etc.</p><p>The inventory is coded in its own separate plugin, which can be added to multiple game projects.</p></section>
+    <section><h2>Overview</h2><ul class="skills"><li>Spatial Inventory</li><li>Functional Items</li><li>Item Fragment System</li><li>Tooltip popups</li><li>Equipment</li><li>Consumables</li><li>Stackable Items</li><li>Programmed for Multiplayer</li></ul></section>
+</div>
+<section class="w gal"><h2>Gallery</h2><div class="shots"><a href="../../Content/web/gallery/inventory_fragments.webp"><img src="../../Content/web/gallery/inventory_fragments_s.webp" width="556" height="391" alt="Inventory Plugin screenshot 1 of 7" loading="lazy"></a><a href="../../Content/web/gallery/inventory_tooltip.webp"><img src="../../Content/web/gallery/inventory_tooltip_s.webp" width="417" height="385" alt="Inventory Plugin screenshot 2 of 7" loading="lazy"></a><a href="../../Content/web/gallery/inventory_character_1.webp"><img src="../../Content/web/gallery/inventory_character_1_s.webp" width="529" height="640" alt="Inventory Plugin screenshot 3 of 7" loading="lazy"></a><a href="../../Content/web/gallery/inventory_character_2.webp"><img src="../../Content/web/gallery/inventory_character_2_s.webp" width="522" height="640" alt="Inventory Plugin screenshot 4 of 7" loading="lazy"></a><a href="../../Content/web/gallery/inventory_items_1.webp"><img src="../../Content/web/gallery/inventory_items_1_s.webp" width="640" height="240" alt="Inventory Plugin screenshot 5 of 7" loading="lazy"></a><a href="../../Content/web/gallery/inventory_items_2.webp"><img src="../../Content/web/gallery/inventory_items_2_s.webp" width="640" height="243" alt="Inventory Plugin screenshot 6 of 7" loading="lazy"></a><a href="../../Content/web/gallery/inventory_options.webp"><img src="../../Content/web/gallery/inventory_options_s.webp" width="168" height="156" alt="Inventory Plugin screenshot 7 of 7" loading="lazy"></a></div></section>
+<a class="next" href="../unreal/pegasus.html"><div class="w"><span>Next project</span><strong>Pegasus</strong></div></a>
+</main>
+<footer id="contact"><div class="w">
+    <h2><a href="mailto:cfedward@proton.me">cfedward@proton.me</a></h2>
+    <div class="links"><a href="https://www.linkedin.com/in/eduard-ciofu-952306227/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/CFEdward" target="_blank" rel="noopener">GitHub</a><a href="https://www.youtube.com/@KinglessKing7" target="_blank" rel="noopener">YouTube</a><a href="../../resume.html">Resume</a></div>
+    <p class="credit"><span>Copyright © 2025 Eduard Ciofu. All rights reserved.</span><span><a href="https://icons8.com/icon/69503/unreal-engine" target="_blank" rel="noopener">Unreal Engine</a> icon by <a href="https://icons8.com" target="_blank" rel="noopener">Icons8</a></span></p>
+</div></footer>
+<script src="../../scripts.js"></script>
 </body>
 </html>

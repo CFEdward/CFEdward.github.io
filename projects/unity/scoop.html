@@ -2,158 +2,46 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eduard Ciofu - Personal Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Scoop, Eduard Ciofu</title>
+    <meta name="description" content="A VR prototype for Visio that guides visually impaired players by haptic feedback instead of sight.">
+    <meta name="theme-color" content="#0A0819">
     <link rel="icon" type="image/png" href="../../Content/icons/ue_favicon.png">
-    <link rel="stylesheet" type="text/css" href="../../style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preload" href="../../Content/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../style.css">
 </head>
 <body>
-    <!-- Navigation (same as homepage) -->
-    <nav class="nav-header">
-        <div class="header-titles">
-            <a href="../../index.html" class="home-link">
-                <h1>EDUARD CIOFU</h1>
-            </a>
-            <div class="subtitle">Gameplay Programmer with experience in Unreal Engine C++ and Unity</div>
-        </div>
-
-        <button class="menu-toggle" aria-label="Toggle navigation">
-            <i class="fas fa-bars"></i>
-        </button>
-
-        <div class="nav-links">
-            <a href="../../index.html">Projects</a>
-            <a href="../../resume.html">Resume</a>
-            <a href="mailto:cfedward@proton.me" class="email-link">cfedward@proton.me</a>
-            <div class="social-icons desktop-socials">
-                <a href="https://www.linkedin.com/in/eduard-ciofu-952306227/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/CFEdward" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.youtube.com/@KinglessKing7" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-            </div>
-            <div class="social-icons mobile-socials-dropdown">
-                <a href="https://www.linkedin.com/in/eduard-ciofu-952306227/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/CFEdward" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.youtube.com/@KinglessKing7" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-            </div>
-        </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="w">
+    <a class="id" href="../../index.html">Eduard Ciofu</a>
+    <nav aria-label="Main">
+        <a href="../../index.html#projects">Projects</a>
+        <a href="../../resume.html">Resume</a>
+        <a href="#contact">Contact</a>
     </nav>
+</div></header>
 
-    <main class="project-main">
-        <div class="project-header">
-            <!-- Desktop back button -->
-            <a href="../../index.html" class="back-button desktop-only">
-                <i class="fas fa-arrow-left"></i>
-                Back to Projects
-            </a>
-
-            <h1 class="project-title">Scoop</h1>
-
-            <!-- Mobile buttons container -->
-            <div class="project-buttons-container">
-                <!-- Mobile back button -->
-                <a href="../../index.html" class="back-button mobile-only">
-                    <i class="fas fa-arrow-left"></i>
-                    Back to Projects
-                </a>
-
-                <!-- GitHub button -->
-                <a href="https://github.com/CFEdward/y2-block2" class="github-button" target="_blank" rel="noopener noreferrer">
-                    <i class="fab fa-github"></i>
-                    GitHub Repo
-                </a>
-            </div>
-        </div>
-
-        <div class="project-columns">
-            <!-- Left Column - Project Details -->
-            <div class="project-details">
-                <section class="project-section">
-                    <h3>Overview</h3>
-                    <ul>
-                        <li><strong>VR</strong></li>
-                        <li><strong>Haptic Experimentation</strong></li>
-                        <li><strong>Built for the visually impaired</strong></li>
-                    </ul>
-                </section>
-
-                <section class="project-section">
-                    <h3>Technical Details</h3>
-                    <ul>
-                        <li><strong>Engine:</strong> Unity</li>
-                        <li><strong>Team:</strong> inTouch (Size: 5)</li>
-                        <li><strong>Role:</strong> Lead Programmer</li>
-                        <li><strong>Genre:</strong> VR Experiment</li>
-                        <li><strong>Platform:</strong> Meta Quest</li>
-                    </ul>
-                </section>
-
-                <section class="project-section">
-                    <h3>Features</h3>
-                    <p>
-                        This project was built according to our client <strong>Visio</strong>'s requirements as a prototype in VR.
-                    </p><br />
-                    <p>
-                        The purpose was to experiment with haptic feedback in order to provide an accessibility option for visually impaired users.
-                    </p><br />
-                    <p>
-                        The prototype should be fully playable while not relying on sight, but on the haptic feedback
-                        that guides the player to aim towards the floating trash.
-                    </p>
-                </section>
-            </div>
-
-            <!-- Right Column - Media -->
-            <div class="project-media">
-                <div class="video-container">
-                    <iframe src="https://www.youtube.com/embed/TeLaasspbkw?autoplay=1&mute=1&rel=0&loop=1&playlist=TeLaasspbkw"
-                            frameborder="0"
-                            allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen>
-                    </iframe>
-                </div>
-
-                <section class="gallery-section">
-                    <h3 class="gallery-title">Gallery</h3>
-                    <div class="gallery-container">
-                        <button class="scroll-arrow gallery-scroll-left" aria-label="Scroll gallery left">
-                            <i class="fas fa-chevron-left"></i>
-                        </button>
-                        <div class="gallery-grid">
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/scoop/scoop_concept.png">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/scoop/scoop_magnet.png">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/scoop/scoop_impairment_1.png">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/scoop/scoop_impairment_2.png">
-                            </div>
-                        </div>
-                        <button class="scroll-arrow gallery-scroll-right" aria-label="Scroll gallery right">
-                            <i class="fas fa-chevron-right"></i>
-                        </button>
-                    </div>
-                </section>
-            </div>
-        </div>
-    </main>
-
-    <footer>
-        <div class="footer-content">
-            <a href="mailto:cfedward@proton.me" class="email-link footer-email">cfedward@proton.me</a>
-            <div class="copyright">
-                <a target="_blank" href="https://icons8.com/icon/69503/unreal-engine">Unreal Engine</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
-            </div>
-            <div class="copyright">
-                Copyright © 2025 Eduard Ciofu. All rights reserved.
-            </div>
-        </div>
-    </footer>
-
-    <script src="../../scripts.js"></script>
+<main id="main">
+<section class="band top"><div class="w">
+    <a class="back" href="../../index.html#projects">Back to projects</a>
+    <div class="title"><h1>Scoop</h1><a class="btn" href="https://github.com/CFEdward/y2-block2" target="_blank" rel="noopener noreferrer">View code on GitHub</a></div>
+</div></section>
+<div class="w media">
+    <div class="video"><iframe src="https://www.youtube.com/embed/TeLaasspbkw?autoplay=1&amp;mute=1&amp;rel=0&amp;loop=1&amp;playlist=TeLaasspbkw" title="Scoop gameplay video" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <section><h2>Technical details</h2><dl class="facts"><div><dt>Engine</dt><dd>Unity</dd></div><div><dt>Team</dt><dd>inTouch (Size: 5)</dd></div><div><dt>Role</dt><dd>Lead Programmer</dd></div><div><dt>Genre</dt><dd>VR Experiment</dd></div><div><dt>Platform</dt><dd>Meta Quest</dd></div></dl></section>
+</div>
+<div class="w two sec">
+    <section class="prose"><h2>Features</h2><p>This project was built according to our client <strong>Visio</strong>'s requirements as a prototype in VR.</p><p>The purpose was to experiment with haptic feedback in order to provide an accessibility option for visually impaired users.</p><p>The prototype should be fully playable while not relying on sight, but on the haptic feedback that guides the player to aim towards the floating trash.</p></section>
+    <section><h2>Overview</h2><ul class="skills"><li>VR</li><li>Haptic Experimentation</li><li>Built for the visually impaired</li></ul></section>
+</div>
+<section class="w gal"><h2>Gallery</h2><div class="shots"><a href="../../Content/web/gallery/scoop_concept.webp"><img src="../../Content/web/gallery/scoop_concept_s.webp" width="640" height="480" alt="Scoop screenshot 1 of 4" loading="lazy"></a><a href="../../Content/web/gallery/scoop_magnet.webp"><img src="../../Content/web/gallery/scoop_magnet_s.webp" width="368" height="640" alt="Scoop screenshot 2 of 4" loading="lazy"></a><a href="../../Content/web/gallery/scoop_impairment_1.webp"><img src="../../Content/web/gallery/scoop_impairment_1_s.webp" width="640" height="359" alt="Scoop screenshot 3 of 4" loading="lazy"></a><a href="../../Content/web/gallery/scoop_impairment_2.webp"><img src="../../Content/web/gallery/scoop_impairment_2_s.webp" width="640" height="359" alt="Scoop screenshot 4 of 4" loading="lazy"></a></div></section>
+<a class="next" href="../unreal/aura.html"><div class="w"><span>Next project</span><strong>Aura</strong></div></a>
+</main>
+<footer id="contact"><div class="w">
+    <h2><a href="mailto:cfedward@proton.me">cfedward@proton.me</a></h2>
+    <div class="links"><a href="https://www.linkedin.com/in/eduard-ciofu-952306227/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/CFEdward" target="_blank" rel="noopener">GitHub</a><a href="https://www.youtube.com/@KinglessKing7" target="_blank" rel="noopener">YouTube</a><a href="../../resume.html">Resume</a></div>
+    <p class="credit"><span>Copyright © 2025 Eduard Ciofu. All rights reserved.</span><span><a href="https://icons8.com/icon/69503/unreal-engine" target="_blank" rel="noopener">Unreal Engine</a> icon by <a href="https://icons8.com" target="_blank" rel="noopener">Icons8</a></span></p>
+</div></footer>
+<script src="../../scripts.js"></script>
 </body>
 </html>

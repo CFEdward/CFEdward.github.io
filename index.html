@@ -2,162 +2,97 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eduard Ciofu - Personal Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Eduard Ciofu, gameplay programmer</title>
+    <meta name="description" content="Portfolio of Eduard Ciofu, a gameplay programmer working in Unreal Engine C++ and Unity.">
+    <meta name="theme-color" content="#0A0819">
     <link rel="icon" type="image/png" href="Content/icons/ue_favicon.png">
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preload" href="Content/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav class="nav-header">
-        <div class="header-titles">
-            <a href="#" class="home-link">
-                <h1>EDUARD CIOFU</h1>
-            </a>
-            <div class="subtitle">Gameplay Programmer with experience in Unreal Engine C++ and Unity</div>
-        </div>
-
-        <button class="menu-toggle" aria-label="Toggle navigation">
-            <i class="fas fa-bars"></i>
-        </button>
-
-        <div class="nav-links">
-            <a href="#">Projects</a>
-            <a href="resume.html">Resume</a>
-            <a href="mailto:cfedward@proton.me" class="email-link">cfedward@proton.me</a>
-            <div class="social-icons desktop-socials">
-                <a href="https://www.linkedin.com/in/eduard-ciofu-952306227/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/CFEdward" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.youtube.com/@KinglessKing7" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-            </div>
-            <div class="social-icons mobile-socials-dropdown">
-                <a href="https://www.linkedin.com/in/eduard-ciofu-952306227/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/CFEdward" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.youtube.com/@KinglessKing7" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-            </div>
-        </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="w">
+    <a class="id" href="index.html">Eduard Ciofu</a>
+    <nav aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="#contact">Contact</a>
     </nav>
+</div></header>
 
-    <div class="all-projects" id="projects">
-        <!-- Unreal Engine Projects Section -->
-        <section class="projects-section">
-            <h2 class="section-header">
-                <img src="Content\icons\ue_favicon.png" alt="UE_icon" style="width:25px;height:25px;">
-                Unreal Engine Projects
-            </h2>
-            <div class="projects-container">
-                <button class="scroll-arrow scroll-left" aria-label="Scroll left">
-                    <i class="fas fa-chevron-left"></i>
-                </button>
-                <div class="projects-grid">
-                    <a href="projects/unreal/aura.html" class="project-card">
-                        <div class="card-image" style="background-image: url('Content/project_thumbnails/aura_thumb.jpg') "></div>
-                        <div class="card-content">
-                            <h3>Aura</h3>
-                            <p>My most ambitious project, using the Gameplay Ability System (GAS), it is a top-down RPG style game supporting CO-OP.</p>
-                        </div>
-                    </a>
-                    <a href="projects/unreal/blaster.html" class="project-card">
-                        <div class="card-image" style="background-image: url('Content/project_thumbnails/blaster_thumb.jpg') "></div>
-                        <div class="card-content">
-                            <h3>Blaster</h3>
-                            <p>Fully functional Multiplayer Shooter over Steam as a listen server with Lag Compensation techniques applied.</p>
-                        </div>
-                    </a>
-                    <a href="projects/unreal/inventory.html" class="project-card">
-                        <div class="card-image" style="background-image: url('Content/project_thumbnails/inventory_thumb.jpg') "></div>
-                        <div class="card-content">
-                            <h3>Inventory Plugin</h3>
-                            <p>A complex and feature complete grid inventory system packaged as a plugin to be easily added to other projects.</p>
-                        </div>
-                    </a>
-                    <a href="projects/unreal/pegasus.html" class="project-card">
-                        <div class="card-image" style="background-image: url('Content/project_thumbnails/pegasus_thumb.jpg') "></div>
-                        <div class="card-content">
-                            <h3>Pegasus</h3>
-                            <p>A more complex shooter with a wide range of features, from weapon Data Tables to item pickups, AI, gunplay, responsive controls etc.</p>
-                        </div>
-                    </a>
-                    <a href="projects/unreal/windcaller.html" class="project-card">
-                        <div class="card-image" style="background-image: url('Content/project_thumbnails/windcaller_thumb.jpg')"></div>
-                        <div class="card-content">
-                            <h3>Windcaller</h3>
-                            <p>The basis for a hack&slash / adventure game featuring melee combat, a stamina system and basic AI and item pickups.</p>
-                        </div>
-                    </a>
-                    <a href="projects/unreal/gauntlet.html" class="project-card">
-                        <div class="card-image" style="background-image: url('Content/project_thumbnails/gauntlet_thumb.png')"></div>
-                        <div class="card-content">
-                            <h3>Gauntlet</h3>
-                            <p>My first attempt at creating a shooter game. It features very basic gunplay and AI.</p>
-                        </div>
-                    </a>
-                    <a href="projects/unreal/mars_invasion.html" class="project-card">
-                        <div class="card-image" style="background-image: url('Content/project_thumbnails/mars_invasion_thumb.png')"></div>
-                        <div class="card-content">
-                            <h3>Mars Invasion</h3>
-                            <p>This is the first and only project I fully created with Blueprints instead of C++. It’s an isometric shooter where you have to defend against waves of enemies.</p>
-                        </div>
-                    </a>
-                </div>
-                <button class="scroll-arrow scroll-right" aria-label="Scroll right">
-                    <i class="fas fa-chevron-right"></i>
-                </button>
-            </div>
-        </section>
-
-        <!-- Unity Projects Section -->
-        <section class="projects-section">
-            <h2 class="section-header">
-                <i class="fab fa-unity" style="color: #888888;"></i>
-                Unity Projects
-            </h2>
-            <div class="projects-container">
-                <button class="scroll-arrow scroll-left" aria-label="Scroll left">
-                    <i class="fas fa-chevron-left"></i>
-                </button>
-                <div class="projects-grid">
-                    <a href="projects/unity/liberte.html" class="project-card">
-                        <div class="card-image" style="background-image: url('Content/project_thumbnails/liberte_thumb.jpg')"></div>
-                        <div class="card-content">
-                            <h3>Liberte</h3>
-                            <p>AR Museum experience showcasing the ship Liberte situated at the headquarters of Wagenborg in Delfzijl, Netherlands.</p>
-                        </div>
-                    </a>
-                    <a href="projects/unity/new_eden.html" class="project-card">
-                        <div class="card-image" style="background-image: url('Content/project_thumbnails/new_eden_thumb.png')"></div>
-                        <div class="card-content">
-                            <h3>New Eden</h3>
-                            <p>An adventure game where the player needs to learn an alien language in order to progress with the ability to switch between AR and VR.</p>
-                        </div>
-                    </a>
-                    <a href="projects/unity/scoop.html" class="project-card">
-                        <div class="card-image" style="background-image: url('Content/project_thumbnails/scoop_thumb.jpg')"></div>
-                        <div class="card-content">
-                            <h3>Scoop</h3>
-                            <p>VR prototype experimenting with haptic feedback in order to create accessibility options for the visually impaired.</p>
-                        </div>
-                    </a>
-                </div>
-                <button class="scroll-arrow scroll-right" aria-label="Scroll right">
-                    <i class="fas fa-chevron-right"></i>
-                </button>
-            </div>
-        </section>
+<main id="main">
+<section class="hero">
+    <div class="intro"><h1>Gameplay programmer in Unreal Engine C++ and Unity</h1>
+        <p>I build the systems underneath a game: abilities, netcode, inventories and enemy AI. Based in Assen, Netherlands.</p>
+        <div class="cta"><a class="btn" href="#projects">See projects</a><a href="resume.html">Read my resume</a></div></div>
+    <figure><img src="Content/web/blaster_ssr.webp" alt="A Blaster character surrounded by a trail of red wireframe hitboxes"><figcaption>Server-side rewind in Blaster. Each red box is a stored hitbox position, used to check shots under high lag.</figcaption></figure>
+</section>
+<section class="w sec" id="projects">
+    <div class="bar"><h2>Projects</h2><div class="chips" role="group" aria-label="Filter projects by system"><button type="button" data-f="all" aria-pressed="true">All projects</button><button type="button" data-f="mp" aria-pressed="false">Multiplayer</button><button type="button" data-f="gas" aria-pressed="false">Ability System</button><button type="button" data-f="ai" aria-pressed="false">Enemy AI</button><button type="button" data-f="inv" aria-pressed="false">Items and inventory</button><button type="button" data-f="save" aria-pressed="false">Save systems</button><button type="button" data-f="xr" aria-pressed="false">AR and VR</button></div></div>
+    <div class="rows">
+    <a class="row" href="projects/unreal/aura.html" data-t="mp gas ai save">
+        <div class="pic"><img src="Content/web/aura_s.webp" alt="Screenshot of Aura" loading="lazy" style="object-position:60% 40%"></div>
+        <div class="text"><h3>Aura</h3><p>A top-down RPG built on the Gameplay Ability System, with stats, spells, leveling, save slots and co-op. My most ambitious project.</p><p class="sys">Gameplay Ability System, attributes and effects, spell menu, enemy AI and abilities, save and load slots, co-op</p></div>
+        <dl class="facts"><div><dt>Engine</dt><dd>Unreal Engine 5</dd></div><div><dt>Role</dt><dd>Solo developer</dd></div><div><dt>Genre</dt><dd>RPG</dd></div><div><dt>Platform</dt><dd>PC</dd></div></dl>
+    </a>
+    <a class="row" href="projects/unreal/blaster.html" data-t="mp inv">
+        <div class="pic"><img src="Content/web/blaster_s.webp" alt="Screenshot of Blaster" loading="lazy" style="object-position:50% 30%"></div>
+        <div class="text"><h3>Blaster</h3><p>A multiplayer shooter that runs over Steam as a listen server, with lag compensation to keep hits fair on slow connections.</p><p class="sys">Steam sessions, replication, client-side prediction, server-side rewind, multiple game modes, powerups</p></div>
+        <dl class="facts"><div><dt>Engine</dt><dd>Unreal Engine 5</dd></div><div><dt>Role</dt><dd>Solo developer</dd></div><div><dt>Genre</dt><dd>Shooter</dd></div><div><dt>Platform</dt><dd>PC</dd></div></dl>
+    </a>
+    <a class="row" href="projects/unreal/inventory.html" data-t="mp inv">
+        <div class="pic"><img src="Content/web/inventory_s.webp" alt="Screenshot of Inventory Plugin" loading="lazy" style="object-position:50% 50%"></div>
+        <div class="text"><h3>Inventory Plugin</h3><p>A spatial grid inventory packaged as a plugin. Items are assembled from modular fragments, so new behaviour drops in.</p><p class="sys">Spatial grid, item fragments, equipment, consumables, stack and split, programmed for multiplayer</p></div>
+        <dl class="facts"><div><dt>Engine</dt><dd>Unreal Engine 5</dd></div><div><dt>Role</dt><dd>Solo developer</dd></div><div><dt>Genre</dt><dd>Plugin</dd></div><div><dt>Platform</dt><dd>PC</dd></div></dl>
+    </a>
+    <a class="row" href="projects/unreal/pegasus.html" data-t="ai inv anim">
+        <div class="pic"><img src="Content/web/pegasus_s.webp" alt="Screenshot of Pegasus" loading="lazy" style="object-position:30% 40%"></div>
+        <div class="text"><h3>Pegasus</h3><p>A shooter with data-driven weapons, item pickups, AI enemies and a full locomotion setup with blendspaces and aim offsets.</p><p class="sys">Data-driven weapons, Animation Blueprints, AI Behavior Trees, dynamic crosshairs, simple inventory, material creation</p></div>
+        <dl class="facts"><div><dt>Engine</dt><dd>Unreal Engine 4</dd></div><div><dt>Role</dt><dd>Solo developer</dd></div><div><dt>Genre</dt><dd>Shooter</dd></div><div><dt>Platform</dt><dd>PC</dd></div></dl>
+    </a>
+    <a class="row" href="projects/unreal/windcaller.html" data-t="ai inv save">
+        <div class="pic"><img src="Content/web/windcaller_s.webp" alt="Screenshot of Windcaller" loading="lazy" style="object-position:50% 50%"></div>
+        <div class="text"><h3>Windcaller</h3><p>The basis for a hack and slash adventure, with melee combat, a stamina system, basic AI and item pickups.</p><p class="sys">Melee combat, sprint and stamina, equip weapons, save and load, level hazards, pickups</p></div>
+        <dl class="facts"><div><dt>Engine</dt><dd>Unreal Engine 4</dd></div><div><dt>Role</dt><dd>Solo developer</dd></div><div><dt>Genre</dt><dd>Action adventure</dd></div><div><dt>Platform</dt><dd>PC</dd></div></dl>
+    </a>
+    <a class="row" href="projects/unreal/gauntlet.html" data-t="ai">
+        <div class="pic"><img src="Content/web/gauntlet_s.webp" alt="Screenshot of Gauntlet" loading="lazy" style="object-position:40% 50%"></div>
+        <div class="text"><h3>Gauntlet</h3><p>My first shooter, made to learn the C++ workflow in Unreal and how C++ and Blueprints fit together.</p><p class="sys">Shooting mechanics, AI detection, AI movement, Behavior Tree and Blackboard</p></div>
+        <dl class="facts"><div><dt>Engine</dt><dd>Unreal Engine 4</dd></div><div><dt>Role</dt><dd>Solo developer</dd></div><div><dt>Genre</dt><dd>Shooter</dd></div><div><dt>Platform</dt><dd>PC</dd></div></dl>
+    </a>
+    <a class="row" href="projects/unreal/mars_invasion.html" data-t="bp">
+        <div class="pic"><img src="Content/web/mars_invasion_s.webp" alt="Screenshot of Mars Invasion" loading="lazy" style="object-position:50% 50%"></div>
+        <div class="text"><h3>Mars Invasion</h3><p>A space marine holds off waves of enemies. The one project I built entirely in Blueprints instead of C++.</p><p class="sys">Top-down perspective, enemy waves, Blueprint scripting</p></div>
+        <dl class="facts"><div><dt>Engine</dt><dd>Unreal Engine 4</dd></div><div><dt>Role</dt><dd>Solo developer</dd></div><div><dt>Genre</dt><dd>Top-down swarm</dd></div><div><dt>Platform</dt><dd>PC</dd></div></dl>
+    </a>
+    <a class="row" href="projects/unity/liberte.html" data-t="xr">
+        <div class="pic"><img src="Content/web/liberte_s.webp" alt="Screenshot of Liberte" loading="lazy" style="object-position:50% 50%"></div>
+        <div class="text"><h3>Liberte</h3><p>An AR museum experience about the ship Liberte, made for Wagenborg and played at their headquarters in Delfzijl.</p><p class="sys">Hand tracking, tutorial and UI interactions, anchoring system, time travel mechanic, voice acting</p></div>
+        <dl class="facts"><div><dt>Engine</dt><dd>Unity</dd></div><div><dt>Role</dt><dd>Programmer and voice actor</dd></div><div><dt>Genre</dt><dd>AR museum</dd></div><div><dt>Platform</dt><dd>Meta Quest</dd></div></dl>
+    </a>
+    <a class="row" href="projects/unity/new_eden.html" data-t="xr">
+        <div class="pic"><img src="Content/web/new_eden_s.webp" alt="Screenshot of New Eden" loading="lazy" style="object-position:50% 50%"></div>
+        <div class="text"><h3>New Eden</h3><p>Learn an alien language to move forward, drawing its signs by hand and switching between AR and VR as you play.</p><p class="sys">VR and AR switching, hand tracking, drawing mechanic, object placing in AR</p></div>
+        <dl class="facts"><div><dt>Engine</dt><dd>Unity</dd></div><div><dt>Role</dt><dd>Lead programmer</dd></div><div><dt>Genre</dt><dd>VR/AR adventure</dd></div><div><dt>Platform</dt><dd>Meta Quest</dd></div></dl>
+    </a>
+    <a class="row" href="projects/unity/scoop.html" data-t="xr">
+        <div class="pic"><img src="Content/web/scoop_s.webp" alt="Screenshot of Scoop" loading="lazy" style="object-position:50% 50%"></div>
+        <div class="text"><h3>Scoop</h3><p>A VR prototype for Visio that guides visually impaired players by haptic feedback instead of sight.</p><p class="sys">Haptic feedback, accessibility, VR prototype</p></div>
+        <dl class="facts"><div><dt>Engine</dt><dd>Unity</dd></div><div><dt>Role</dt><dd>Lead programmer</dd></div><div><dt>Genre</dt><dd>VR experiment</dd></div><div><dt>Platform</dt><dd>Meta Quest</dd></div></dl>
+    </a>
     </div>
-
-    <footer>
-        <div class="footer-content">
-            <a href="mailto:cfedward@proton.me" class="email-link footer-email">cfedward@proton.me</a>
-            <div class="copyright">
-                <a target="_blank" href="https://icons8.com/icon/69503/unreal-engine">Unreal Engine</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
-            </div>
-            <div class="copyright">
-                Copyright © 2025 Eduard Ciofu. All rights reserved.
-            </div>
-        </div>
-    </footer>
-
-    <script src="scripts.js"></script>
+</section>
+<section class="band sec"><div class="w two">
+    <div><h2>Experience and education</h2><ol class="jobs"><li><h3>Game Programmer Internship</h3><p class="where">Wagenborg<span>From 09/2025</span></p><p>Building a specialized game for a client.</p></li><li><h3>Creative Media and Game Technologies</h3><p class="where">Hanzehogeschool Groningen<span>2023 to present</span></p><p>Game Design major.</p></li><li><h3>QA Tester</h3><p class="where">Electronic Arts<span>05/2019 to 08/2019</span></p><p>Tested Star Wars Jedi: Fallen Order and managed bug reports in Jira.</p></li></ol></div>
+    <div><h2>Skills</h2><ul class="skills"><li>Unreal Engine, C++ and Blueprints</li><li>Multiplayer programming</li><li>Gameplay Ability System</li><li>Unity and C#</li><li>Object-oriented design</li><li>Git version control</li></ul></div>
+</div></section>
+</main>
+<footer id="contact"><div class="w">
+    <h2><a href="mailto:cfedward@proton.me">cfedward@proton.me</a></h2>
+    <div class="links"><a href="https://www.linkedin.com/in/eduard-ciofu-952306227/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/CFEdward" target="_blank" rel="noopener">GitHub</a><a href="https://www.youtube.com/@KinglessKing7" target="_blank" rel="noopener">YouTube</a><a href="resume.html">Resume</a></div>
+    <p class="credit"><span>Copyright © 2025 Eduard Ciofu. All rights reserved.</span><span><a href="https://icons8.com/icon/69503/unreal-engine" target="_blank" rel="noopener">Unreal Engine</a> icon by <a href="https://icons8.com" target="_blank" rel="noopener">Icons8</a></span></p>
+</div></footer>
+<script src="scripts.js"></script>
 </body>
 </html>
