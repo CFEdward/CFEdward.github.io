@@ -2,177 +2,51 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eduard Ciofu - Personal Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Aura, Eduard Ciofu</title>
+    <meta name="description" content="A top-down RPG built on the Gameplay Ability System, with stats, spells, leveling, save slots and co-op. My most ambitious project.">
+    <meta name="theme-color" content="#0A0819">
     <link rel="icon" type="image/png" href="../../Content/icons/ue_favicon.png">
-    <link rel="stylesheet" type="text/css" href="../../style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preload" href="../../Content/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../style.css">
 </head>
 <body>
-    <!-- Navigation (same as homepage) -->
-    <nav class="nav-header">
-        <div class="header-titles">
-            <a href="../../index.html" class="home-link">
-                <h1>EDUARD CIOFU</h1>
-            </a>
-            <div class="subtitle">Gameplay Programmer with experience in Unreal Engine C++ and Unity</div>
-        </div>
-
-        <button class="menu-toggle" aria-label="Toggle navigation">
-            <i class="fas fa-bars"></i>
-        </button>
-
-        <div class="nav-links">
-            <a href="../../index.html">Projects</a>
-            <a href="../../resume.html">Resume</a>
-            <a href="mailto:cfedward@proton.me" class="email-link">cfedward@proton.me</a>
-            <div class="social-icons desktop-socials">
-                <a href="https://www.linkedin.com/in/eduard-ciofu-952306227/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/CFEdward" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.youtube.com/@KinglessKing7" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-            </div>
-            <div class="social-icons mobile-socials-dropdown">
-                <a href="https://www.linkedin.com/in/eduard-ciofu-952306227/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/CFEdward" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="https://www.youtube.com/@KinglessKing7" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-            </div>
-        </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="w">
+    <a class="id" href="../../index.html">Eduard Ciofu</a>
+    <nav aria-label="Main">
+        <a href="../../index.html#projects">Projects</a>
+        <a href="../../resume.html">Resume</a>
+        <a href="#contact">Contact</a>
     </nav>
+    <div class="social">
+        <a href="https://www.linkedin.com/in/eduard-ciofu-952306227/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+        <a href="https://github.com/CFEdward" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+        <a href="https://www.youtube.com/@KinglessKing7" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+    </div>
+</div></header>
 
-    <main class="project-main">
-        <div class="project-header">
-            <!-- Desktop back button -->
-            <a href="../../index.html" class="back-button desktop-only">
-                <i class="fas fa-arrow-left"></i>
-                Back to Projects
-            </a>
-
-            <h1 class="project-title">Aura</h1>
-
-            <!-- Mobile buttons container -->
-            <div class="project-buttons-container">
-                <!-- Mobile back button -->
-                <a href="../../index.html" class="back-button mobile-only">
-                    <i class="fas fa-arrow-left"></i>
-                    Back to Projects
-                </a>
-
-                <!-- GitHub button -->
-                <a href="https://github.com/CFEdward/gas-aura" class="github-button" target="_blank" rel="noopener noreferrer">
-                    <i class="fab fa-github"></i>
-                    GitHub Repo
-                </a>
-            </div>
-        </div>
-
-        <div class="project-columns">
-            <!-- Left Column - Project Details -->
-            <div class="project-details">
-                <section class="project-section">
-                    <h3>Overview</h3>
-                    <ul>
-                        <li><strong>Gameplay Ability System (GAS)</strong></li>
-                        <li><strong>Primary and Secondary Attributes</strong></li>
-                        <li><strong>Gameplay Abilities</strong></li>
-                        <li><strong>Gameplay Effects</strong></li>
-                        <li><strong>Gameplay Tags</strong></li>
-                        <li><strong>Gameplay Cues</strong></li>
-                        <li><strong>UI following both MVC and MVVM (to experiment)</strong></li>
-                        <li><strong>Spell Menu</strong></li>
-                        <li><strong>RPG Enemy Classes</strong></li>
-                        <li><strong>Enemy AI</strong></li>
-                        <li><strong>Enemy Abilities</strong></li>
-                        <li><strong>Leveling System</strong></li>
-                        <li><strong>Save & Load Slot System</strong></li>
-                        <li><strong>CO-OP supported</strong></li>
-                    </ul>
-                </section>
-
-                <section class="project-section">
-                    <h3>Technical Details</h3>
-                    <ul>
-                        <li><strong>Engine:</strong> Unreal Engine 5</li>
-                        <li><strong>Role:</strong> Solo Developer</li>
-                        <li><strong>Genre:</strong> RPG</li>
-                        <li><strong>Platform:</strong> PC</li>
-                    </ul>
-                </section>
-
-                <section class="project-section">
-                    <h3>Features</h3>
-                    <p>
-                        My most ambitious project, using the Gameplay Ability System (GAS), it is a top-down RPG style game complete with a
-                        stats system, abilities, leveling up, spells, attributes, menus and supporting CO-OP, among other things.
-                    </p><br />
-                    <p>
-                        The player has Primary Attributes and Secondary Attributes that derive from the Primary ones using certain formulas.
-                        This together with the Abilities can be upgraded through a Level Up system.
-                    </p><br />
-                    <p>
-                        This project helped me cover more advanced topics such as custom <strong>Async Tasks, Ability Tasks,
-                        Blueprint Function Libraries, Asset Managers, Singletons, custom Gameplay Effect Contexts, Net Serialization,
-                        Struct Ops Type Traits, C++ Lambdas, game mechanics algorithms</strong> etc.
-                    </p><br />
-                    <p>
-                        GAS is an amazing system and learning its intricacies felt very rewarding.
-                    </p>
-                </section>
-            </div>
-
-            <!-- Right Column - Media -->
-            <div class="project-media">
-                <div class="video-container">
-                    <iframe src="https://www.youtube.com/embed/UXgCj97Lsdg?autoplay=1&mute=1&rel=0&loop=1&playlist=UXgCj97Lsdg"
-                            frameborder="0"
-                            allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen>
-                    </iframe>
-                </div>
-
-                <section class="gallery-section">
-                    <h3 class="gallery-title">Gallery</h3>
-                    <div class="gallery-container">
-                        <button class="scroll-arrow gallery-scroll-left" aria-label="Scroll gallery left">
-                            <i class="fas fa-chevron-left"></i>
-                        </button>
-                        <div class="gallery-grid">
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/aura/aura_abilities.jpg">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/aura/aura_attributes.jpg">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/aura/aura_slots.jpg">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/aura/aura_electrocute.jpg">
-                            </div>
-                            <div class="gallery-item">
-                                <img src="../../Content/project_gallery/aura/aura_enemies.jpg">
-                            </div>
-                        </div>
-                        <button class="scroll-arrow gallery-scroll-right" aria-label="Scroll gallery right">
-                            <i class="fas fa-chevron-right"></i>
-                        </button>
-                    </div>
-                </section>
-            </div>
-        </div>
-    </main>
-
-    <footer>
-        <div class="footer-content">
-            <a href="mailto:cfedward@proton.me" class="email-link footer-email">cfedward@proton.me</a>
-            <div class="copyright">
-                <a target="_blank" href="https://icons8.com/icon/69503/unreal-engine">Unreal Engine</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
-            </div>
-            <div class="copyright">
-                Copyright © 2025 Eduard Ciofu. All rights reserved.
-            </div>
-        </div>
-    </footer>
-
-    <script src="../../scripts.js"></script>
+<main id="main">
+<section class="band top"><div class="w">
+    <a class="back" href="../../index.html#projects">Back to projects</a>
+    <div class="title"><h1>Aura</h1><a class="btn" href="https://github.com/CFEdward/gas-aura" target="_blank" rel="noopener noreferrer">View code on GitHub</a></div>
+</div></section>
+<div class="w media">
+    <div class="video"><iframe src="https://www.youtube.com/embed/UXgCj97Lsdg?autoplay=1&amp;mute=1&amp;rel=0&amp;loop=1&amp;playlist=UXgCj97Lsdg" title="Aura gameplay video" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    <section><h2>Technical details</h2><dl class="facts"><div><dt>Engine</dt><dd>Unreal Engine 5</dd></div><div><dt>Role</dt><dd>Solo Developer</dd></div><div><dt>Genre</dt><dd>RPG</dd></div><div><dt>Platform</dt><dd>PC</dd></div></dl></section>
+</div>
+<div class="w two sec">
+    <section class="prose"><h2>Features</h2><p>My most ambitious project, using the Gameplay Ability System (GAS), it is a top-down RPG style game complete with a stats system, abilities, leveling up, spells, attributes, menus and supporting CO-OP, among other things.</p><p>The player has Primary Attributes and Secondary Attributes that derive from the Primary ones using certain formulas. This together with the Abilities can be upgraded through a Level Up system.</p><p>This project helped me cover more advanced topics such as custom <strong>Async Tasks, Ability Tasks, Blueprint Function Libraries, Asset Managers, Singletons, custom Gameplay Effect Contexts, Net Serialization, Struct Ops Type Traits, C++ Lambdas, game mechanics algorithms</strong> etc.</p><p>GAS is an amazing system and learning its intricacies felt very rewarding.</p></section>
+    <section><h2>Overview</h2><ul class="skills"><li>Gameplay Ability System (GAS)</li><li>Primary and Secondary Attributes</li><li>Gameplay Abilities</li><li>Gameplay Effects</li><li>Gameplay Tags</li><li>Gameplay Cues</li><li>UI following both MVC and MVVM (to experiment)</li><li>Spell Menu</li><li>RPG Enemy Classes</li><li>Enemy AI</li><li>Enemy Abilities</li><li>Leveling System</li><li>Save &amp; Load Slot System</li><li>CO-OP supported</li></ul></section>
+</div>
+<section class="w gal"><h2>Gallery</h2><div class="shots"><a href="../../Content/web/gallery/aura_abilities.webp"><img src="../../Content/web/gallery/aura_abilities_s.webp" width="536" height="640" alt="Aura screenshot 1 of 5" loading="lazy"></a><a href="../../Content/web/gallery/aura_attributes.webp"><img src="../../Content/web/gallery/aura_attributes_s.webp" width="537" height="640" alt="Aura screenshot 2 of 5" loading="lazy"></a><a href="../../Content/web/gallery/aura_slots.webp"><img src="../../Content/web/gallery/aura_slots_s.webp" width="640" height="359" alt="Aura screenshot 3 of 5" loading="lazy"></a><a href="../../Content/web/gallery/aura_electrocute.webp"><img src="../../Content/web/gallery/aura_electrocute_s.webp" width="539" height="450" alt="Aura screenshot 4 of 5" loading="lazy"></a><a href="../../Content/web/gallery/aura_enemies.webp"><img src="../../Content/web/gallery/aura_enemies_s.webp" width="640" height="336" alt="Aura screenshot 5 of 5" loading="lazy"></a></div></section>
+<a class="next" href="../unreal/blaster.html"><div class="w"><span>Next project</span><strong>Blaster</strong></div></a>
+</main>
+<footer id="contact"><div class="w">
+    <h2><a href="mailto:cfedward@proton.me">cfedward@proton.me</a></h2>
+    <div class="links"><a href="https://www.linkedin.com/in/eduard-ciofu-952306227/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a><a href="https://github.com/CFEdward" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a><a href="https://www.youtube.com/@KinglessKing7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>YouTube</a><a href="../../resume.html">Resume</a></div>
+    <p class="credit"><span>Copyright © 2025 Eduard Ciofu. All rights reserved.</span><span><a href="https://icons8.com/icon/69503/unreal-engine" target="_blank" rel="noopener">Unreal Engine</a> icon by <a href="https://icons8.com" target="_blank" rel="noopener">Icons8</a></span></p>
+</div></footer>
+<script src="../../scripts.js"></script>
 </body>
 </html>

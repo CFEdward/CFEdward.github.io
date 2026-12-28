@@ -1,151 +1,46 @@
-// Properly ordered JavaScript
-const menuToggle = document.querySelector('.menu-toggle');
-const navLinks = document.querySelector('.nav-links');
-
-// Menu toggle functionality
-menuToggle.addEventListener('click', (e) => {
-    e.stopPropagation();
-    navLinks.classList.toggle('active');
-    setTimeout(updateContentMargin, 50); // Small delay for transition
-});
-
-// Close menu when clicking outside
-document.addEventListener('click', (e) => {
-    const navLinks = document.querySelector('.nav-links');
-    const menuToggle = document.querySelector('.menu-toggle');
-
-    if (navLinks.classList.contains('active') &&
-        !navLinks.contains(e.target) &&
-        !menuToggle.contains(e.target)) {
-        navLinks.classList.remove('active');
-        updateContentMargin();
-    }
-});
-
-// Dynamic content spacing
-// Update the content margin function to handle project pages
-function updateContentMargin() {
-    const navHeader = document.querySelector('.nav-header');
-    const navHeaderHeight = navHeader.offsetHeight;
-
-    // For homepage
-    const allProjects = document.querySelector('.all-projects');
-    if (allProjects) {
-        allProjects.style.marginTop = `${navHeaderHeight}px`;
-    }
-
-    // For project pages
-    const projectMain = document.querySelector('.project-main');
-    if (projectMain) {
-        projectMain.style.paddingTop = `${navHeaderHeight + 40}px`;
-    }
-
-    // For project pages
-    const resumeContainer = document.querySelector('.resume-container');
-    if (resumeContainer) {
-        resumeContainer.style.paddingTop = `${navHeaderHeight}px`;
-    }
+// Project filters on the homepage
+{
+    const chips = [...document.querySelectorAll('.chips button')];
+    const rows = [...document.querySelectorAll('.row')];
+    chips.forEach(chip => chip.addEventListener('click', () => {
+        const wanted = chip.dataset.f;
+        chips.forEach(c => c.setAttribute('aria-pressed', c === chip));
+        rows.forEach(row => {
+            row.hidden = wanted !== 'all' && !row.dataset.t.split(' ').includes(wanted);
+        });
+    }));
 }
 
-// Initial setup
-updateContentMargin();
-window.addEventListener('resize', updateContentMargin);
+// Full-screen gallery viewer on project pages. Without JavaScript the links open the image.
+{
+    const shots = [...document.querySelectorAll('.shots a')];
+    if (shots.length) {
+        const viewer = document.createElement('dialog');
+        viewer.setAttribute('aria-label', 'Gallery');
+        viewer.innerHTML = '<img alt=""><div><button type="button" data-step="-1">Previous</button><button type="button" data-step="1">Next</button><button type="button" data-close>Close</button></div>';
+        document.body.append(viewer);
+        const image = viewer.querySelector('img');
+        let current = 0;
 
-// Scroll functionality for project grids
-document.querySelectorAll('.projects-container').forEach(container => {
-    const scrollContainer = container.querySelector('.projects-grid');
-    const leftButton = container.querySelector('.scroll-left');
-    const rightButton = container.querySelector('.scroll-right');
-    const scrollAmount = 395;
+        const show = index => {
+            current = (index + shots.length) % shots.length;
+            image.src = shots[current].href;
+            image.alt = shots[current].querySelector('img').alt;
+        };
 
-    function updateButtonStates() {
-        leftButton.disabled = scrollContainer.scrollLeft <= 0;
-        rightButton.disabled = scrollContainer.scrollLeft >=
-            scrollContainer.scrollWidth - scrollContainer.clientWidth;
+        shots.forEach((shot, index) => shot.addEventListener('click', event => {
+            event.preventDefault();
+            show(index);
+            viewer.showModal();
+        }));
+        viewer.addEventListener('click', event => {
+            const step = event.target.dataset.step;
+            if (step) show(current + Number(step));
+            else viewer.close();
+        });
+        viewer.addEventListener('keydown', event => {
+            if (event.key === 'ArrowRight') show(current + 1);
+            if (event.key === 'ArrowLeft') show(current - 1);
+        });
     }
-
-    updateButtonStates();
-
-    leftButton.addEventListener('click', () => {
-        scrollContainer.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
-    });
-
-    rightButton.addEventListener('click', () => {
-        scrollContainer.scrollBy({ left: scrollAmount, behavior: 'smooth' });
-    });
-
-    scrollContainer.addEventListener('scroll', updateButtonStates);
-    window.addEventListener('resize', updateButtonStates);
-});
-
-// Smooth scroll for navigation
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        document.querySelector(this.getAttribute('href')).scrollIntoView({
-            behavior: 'smooth'
-        });
-        navLinks.classList.remove('active');
-    });
-});
-
-document.querySelectorAll('.gallery-container').forEach(container => {
-    const scrollContainer = container.querySelector('.gallery-grid');
-    const leftButton = container.querySelector('.gallery-scroll-left');
-    const rightButton = container.querySelector('.gallery-scroll-right');
-
-    const scrollAmount = () => {
-        if (!scrollContainer.children.length) return 350;
-        const firstItem = scrollContainer.children[0];
-        return firstItem.offsetWidth + parseInt(getComputedStyle(scrollContainer).gap);
-    };
-
-    function updateGalleryButtonStates() {
-        if (!scrollContainer) return;
-        leftButton.disabled = scrollContainer.scrollLeft <= 0;
-        rightButton.disabled = scrollContainer.scrollLeft >=
-            (scrollContainer.scrollWidth - scrollContainer.clientWidth - 1);
-    }
-
-    updateGalleryButtonStates();
-
-    leftButton.addEventListener('click', () => {
-        scrollContainer.scrollBy({ left: -scrollAmount(), behavior: 'smooth' });
-    });
-
-    rightButton.addEventListener('click', () => {
-        scrollContainer.scrollBy({ left: scrollAmount(), behavior: 'smooth' });
-    });
-
-    scrollContainer.addEventListener('scroll', updateGalleryButtonStates);
-    window.addEventListener('resize', updateGalleryButtonStates);
-});
-
-document.querySelectorAll('.gallery-item').forEach(item => {
-    item.addEventListener('click', function () {
-        // Create lightbox container
-        const lightbox = document.createElement('div');
-        lightbox.className = 'lightbox';
-        lightbox.innerHTML = `
-            <div class="lightbox-content">
-                <img src="${this.querySelector('img').src}" alt="${this.querySelector('img').alt}">
-                <button class="lightbox-close">&times;</button>
-            </div>
-        `;
-
-        // Add to document
-        document.body.appendChild(lightbox);
-
-        // Close functionality
-        lightbox.querySelector('.lightbox-close').addEventListener('click', () => {
-            document.body.removeChild(lightbox);
-        });
-
-        // Close when clicking outside image
-        lightbox.addEventListener('click', (e) => {
-            if (e.target === lightbox) {
-                document.body.removeChild(lightbox);
-            }
-        });
-    });
-});
+}
